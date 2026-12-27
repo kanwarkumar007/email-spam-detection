@@ -1,0 +1,49 @@
+{
+  "audit": {
+    "raw": 5574,
+    "missing": 0,
+    "invalid": 0,
+    "conflicting_rows": 0,
+    "duplicates": 415,
+    "kept": 5159
+  },
+  "train": 4128,
+  "test": 1031,
+  "features": 7699,
+  "tn": 901,
+  "fp": 2,
+  "fn": 15,
+  "tp": 113,
+  "accuracy": 0.9835111542192047,
+  "precision": 0.9826086956521739,
+  "recall": 0.8828125,
+  "f1": 0.9300411522633745,
+  "baseline": 0.8758486905916586,
+  "training_eda": [
+    [
+      "Messages",
+      3614,
+      514
+    ],
+    [
+      "Median characters",
+      53.0,
+      149.0
+    ],
+    [
+      "Median words",
+      11.0,
+      25.0
+    ],
+    [
+      "Contains a digit (%)",
+      16.0,
+      93.2
+    ],
+    [
+      "Contains ! (%)",
+      11.7,
+      48.6
+    ]
+  ]
+}

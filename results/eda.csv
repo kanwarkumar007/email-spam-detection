@@ -1,0 +1,6 @@
+measure,ham,spam
+Messages,3614,514
+Median characters,53.0,149.0
+Median words,11.0,25.0
+Contains a digit (%),16.0,93.2
+Contains ! (%),11.7,48.6
